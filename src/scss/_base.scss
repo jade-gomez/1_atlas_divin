@@ -1,0 +1,28 @@
+html {
+  --white: #fff;
+  --blue: #279ef8;
+  --yellow: #f8af27;
+  --green: #12965d;
+  --red: #f82727;
+  --grey: #bcbfc3;
+  --dark-grey: #515050;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+video {
+  display: block;
+}
+
+p {
+  background-color: var(--white);
+}
