@@ -8,6 +8,10 @@ html {
   --dark-grey: #515050;
 }
 
+html[data-theme="dark"] {
+  --grey: #696a6c;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -25,4 +29,34 @@ video {
 
 p {
   background-color: var(--white);
+  color: var(--Text-main, #515050);
+  font-family: "Bubbler One";
+  font-size: 20px;
+}
+
+h1 {
+  color: var(--dark-grey, #515050);
+  font-family: "Caesar Dressing";
+  font-size: 32px;
+  font-weight: 400;
+}
+h2 {
+  color: var(--dark-grey, #515050);
+  font-family: "Caesar Dressing";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+header {
+  background-color: var(--grey);
+}
+
+html[data-theme="light"] #light-mode-btn {
+  display: none;
+}
+
+html[data-theme="dark"] #dark-mode-btn {
+  display: none;
 }

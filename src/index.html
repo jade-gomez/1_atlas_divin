@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html data-theme="light">
   <head>
     <meta charset="utf-8" />
     <title>eikon parcel starter</title>
@@ -22,7 +22,7 @@
     <header>
       <div class="container">
         <div class="row">
-          <div class="col-8 col-lg-2"><div class="logo">ATLAS DIVIN</div></div>
+          <div class="col-8 col-lg-2"><a href="#">ATLAS DIVIN</a></div>
           <div class="col-1">
             <div class="burger-menu">
               <img
@@ -43,7 +43,21 @@
             </nav>
           </div>
           <div class="row">
-            <div class="col-1"><img src="img/toggle-button.svg" alt="" /></div>
+            <button
+              type="button"
+              id="dark-mode-btn"
+              class="header-dark-mode-btn"
+            >
+              Passer au dark mode
+            </button>
+            <button
+              type="button"
+              id="light-mode-btn"
+              class="header-light-mode-btn"
+            >
+              Passer au light mode
+            </button>
+            <!--- <div class="col-1"><img src="img/toggle-button.svg" alt="" /></div>-->
           </div>
         </div>
       </div>
@@ -51,17 +65,19 @@
     <main>
       <div class="container">
         <div class="row">
-          <div class="col-4 col-lg-5 offset-lg-3">
+          <div class="col-8 col-lg-5 offset-lg-3">
             <h1>Voir les dieux des panthéons</h1>
           </div>
         </div>
         <div class="row">
           <div class="col-12 col-lg-9 offset-lg-3">
-            <section>
-              <div class="god-of-the-day">
+            <section class="god-of-the-day">
+              <div class="god-of-the-day-main">
                 <strong>Dieu du jour</strong>
-                <h2>Bacchus</h2>
-                <p>Dieu romain du vin</p>
+                <div class="god-of-the-day-title">
+                  <h2>Bacchus</h2>
+                  <p>Dieu romain du vin</p>
+                </div>
                 <div class="god-of-the-day.text">
                   <p>
                     Egalement Dieu de l'ivresse, des débordements, de la nature
