@@ -1,0 +1,30 @@
+.popular-pantheons-title {
+  margin: 32px 0 12px;
+}
+.pantheon {
+  display: flex;
+  padding: 12px 8px;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 8px;
+}
+
+.pantheon.greek {
+  background-color: var(--blue);
+}
+
+.pantheon.egyptian {
+  background-color: var(--yellow);
+}
+.pantheon.nordic {
+  background-color: var(--green);
+}
+.pantheon.roman {
+  background-color: var(--red);
+}
+
+.popular-pantheons-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
