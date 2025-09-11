@@ -1,0 +1,54 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-top {
+  width: 100%;
+  position: relative;
+}
+.card-top svg {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+}
+.card-top h4 {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 8px 12px;
+  background-color: var(--white);
+}
+
+.athena {
+  border: 2px solid var(--blue, #279ef8);
+  background: var(--white, #fff);
+}
+
+.athena h4 {
+  color: var(--Blue, #279ef8);
+}
+
+.card-bottom {
+  display: flex;
+  padding: 12px;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-bottom-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.card h5 {
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 16px;
+}
