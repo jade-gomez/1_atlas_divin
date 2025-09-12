@@ -20,15 +20,39 @@
   bottom: 0;
   padding: 8px 12px;
   background-color: var(--white);
-}
-
-.athena {
-  border: 2px solid var(--blue, #279ef8);
   background: var(--white, #fff);
 }
 
-.athena h4 {
-  color: var(--Blue, #279ef8);
+.blue {
+  border: 2px solid var(--blue, #279ef8);
+}
+
+.blue h4 {
+  color: var(--blue, #279ef8);
+}
+
+.green {
+  border: 2px solid var(--green);
+}
+
+.green h4 {
+  color: var(--green);
+}
+
+.red {
+  border: 2px solid var(--red);
+}
+
+.red h4 {
+  color: var(--red);
+}
+
+.yellow {
+  border: 2px solid var(--yellow);
+}
+
+.yellow h4 {
+  color: var(--yellow);
 }
 
 .card-bottom {
