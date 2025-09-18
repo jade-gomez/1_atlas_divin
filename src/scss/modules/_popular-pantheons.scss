@@ -1,8 +1,10 @@
 .popular-pantheons {
   margin: 32px 0 40px;
 }
-.popular-pantheons p {
+.popular-pantheons h2 {
   margin-bottom: 12px;
+  font-family: "Bubbler One";
+  font-size: 24px;
 }
 .pantheon {
   display: flex;
@@ -30,4 +32,8 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
+}
+
+.popular-pantheons h3 {
+  color: var(--Background, #fff);
 }
