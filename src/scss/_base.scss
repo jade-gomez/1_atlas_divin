@@ -17,7 +17,15 @@ html[data-theme="dark"] #dark-mode-btn {
 }
 
 html[data-theme="dark"] {
+  --white: #515050;
+  --black: #fff;
+
+  --blue: #a3d7ff;
+  --yellow: #f7f43e;
+  --green: #76e5b5;
+  --red: #f8a7a7;
   --grey: #696a6c;
+  --dark-grey: #f7f6f6;
 }
 
 * {
@@ -29,6 +37,7 @@ html[data-theme="dark"] {
 body {
   font-family: "Bubbler One";
   color: var(--dark-grey, #515050);
+  background-color: var(--white);
 }
 
 a {

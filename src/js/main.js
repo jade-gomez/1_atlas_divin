@@ -1,3 +1,11 @@
+var burger = document.querySelector(".header-burger");
+var menu = document.querySelector(".header-menu");
+
+function toggleMenu() {
+  menu.classList.toggle("is-active");
+}
+
+burger.addEventListener("click", toggleMenu);
 // On commence par créer deux variables JavaScript,
 // pour sélectionner chacune un des deux boutons (light et dark)
 const toggleDarkModeBtn = document.querySelector("#dark-mode-btn");

@@ -4,3 +4,69 @@
   font-size: 40px;
   font-weight: 400;
 }
+header {
+  padding: 20px 12px;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  z-index: 1;
+  background-color: var(--grey, #bcbfc3);
+  top: 0;
+}
+header button {
+  display: flex;
+  width: 48px;
+  align-items: center;
+  border-radius: 4px;
+  padding: 8px 12px;
+  justify-content: center;
+  margin-top: 16px;
+}
+button.header-light-mode-btn {
+  background-color: var(--white);
+  border: none;
+}
+
+button.header-dark-mode-btn {
+  border: 1px solid var(--black, #000);
+  background: var(--Text-main, #515050);
+}
+header li {
+  margin-bottom: 16px;
+}
+
+.header-burger {
+  z-index: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+.header-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 50px;
+  opacity: 0; /* par défaut, le menu a une opacité de 0 */
+  pointer-events: none; /* par défaut, le menu ne peut pas être cliqué */
+  /*transition: opacity 0.3s; /
+  transform: translateX(
+    100%
+  ); 
+  transition: transform 0.3s;  */
+}
+
+.header-menu.is-active {
+  opacity: 1; /* avec la classe is-active, le menu a une opacité de 1 */
+  pointer-events: auto; /* avec la classe is-active, le menu peut être cliqué */
+  display: inline-flex;
+  padding: 20px 12px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  border-top: 1px solid var(--Text-secondary, #000);
+  background: var(--Background-components, #bcbfc3);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  top: 88px;
+  height: 173px;
+}
