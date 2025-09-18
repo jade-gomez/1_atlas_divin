@@ -3,6 +3,7 @@
   flex-direction: column;
   border-radius: 8px;
   overflow: hidden;
+  margin: 6px 0;
 }
 
 .card-top {
@@ -75,10 +76,9 @@
   gap: 12px;
 }
 
-.card h5 {
-  font-size: 20px;
-}
-
 .card p {
   font-size: 16px;
+}
+.cards {
+  margin-bottom: 14px;
 }
