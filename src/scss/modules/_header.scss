@@ -1,5 +1,5 @@
 .header-logo {
-  color: var(--Text-secondary, #000);
+  color: var(--black, #000);
   font-family: "Caesar Dressing";
   font-size: 40px;
   font-weight: 400;
@@ -16,11 +16,12 @@ header {
 header button {
   display: flex;
   width: 48px;
+  height: 40;
   align-items: center;
   border-radius: 4px;
   padding: 8px 12px;
   justify-content: center;
-  margin-top: 16px;
+  margin-bottom: 20px;
 }
 button.header-light-mode-btn {
   background-color: var(--white);
@@ -31,15 +32,13 @@ button.header-dark-mode-btn {
   border: 1px solid var(--black, #000);
   background: var(--Text-main, #515050);
 }
-header li {
-  margin-bottom: 16px;
-}
 
 .header-burger {
   z-index: 1;
   display: flex;
   justify-content: flex-end;
 }
+
 .header-menu {
   position: fixed;
   top: 0;
@@ -47,26 +46,64 @@ header li {
   bottom: 0;
   left: 0;
   padding: 50px;
-  opacity: 0; /* par défaut, le menu a une opacité de 0 */
-  pointer-events: none; /* par défaut, le menu ne peut pas être cliqué */
-  /*transition: opacity 0.3s; /
-  transform: translateX(
-    100%
-  ); 
-  transition: transform 0.3s;  */
+  opacity: 0;
+  pointer-events: none;
 }
 
 .header-menu.is-active {
-  opacity: 1; /* avec la classe is-active, le menu a une opacité de 1 */
-  pointer-events: auto; /* avec la classe is-active, le menu peut être cliqué */
+  opacity: 1;
+  pointer-events: auto;
   display: inline-flex;
   padding: 20px 12px;
   flex-direction: column;
   align-items: flex-start;
-  gap: 10px;
+  gap: 32px;
   border-top: 1px solid var(--Text-secondary, #000);
   background: var(--Background-components, #bcbfc3);
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
   top: 88px;
-  height: 173px;
+  height: 213px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+header a {
+  color: var(--black, #000);
+  font-size: 20px;
+}
+@media (min-width: 1440px) {
+  .header-burger {
+    display: none;
+  }
+  .header-menu {
+    position: static; /* plus besoin de fixed */
+    opacity: 1;
+    pointer-events: auto;
+    display: flex; /* on force l'affichage */
+    flex-direction: row; /* en ligne pour desktop */
+    align-items: center;
+    gap: 32px;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+    height: auto;
+  }
+
+  .header-menu ul {
+    flex-direction: row; /* les liens en ligne */
+    gap: 24px;
+  }
+
+  .header-menu button {
+    margin-bottom: 0; /* enlever le margin inutile */
+  }
+  header nav {
+    justify-content: flex-end;
+  }
 }
